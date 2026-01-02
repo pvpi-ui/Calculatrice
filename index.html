@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculatrice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Calculatrice </h1>
+
+    <form id="calcForm">
+        <input type="text" id="num1" placeholder="Premier nombre">
+        <input type="text" id="num2" placeholder="Deuxième nombre">
+        <button type="submit">Soumettre</button>
+    </form>
+
+    <div id="error"></div>
+
+    <div class="resultats">
+        <p>Somme : <span id="somme">-</span></p>
+        <p>Différence : <span id="difference">-</span></p>
+        <p>Produit : <span id="produit">-</span></p>
+        <p>Quotient : <span id="quotient">-</span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
